@@ -1,0 +1,20 @@
+# Entornos virtuales y Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Datos pesados (instrucciones de descarga en data/raw/README.md)
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/*.pkl
+data/processed/*.joblib
+
+# Sistema operativo e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
