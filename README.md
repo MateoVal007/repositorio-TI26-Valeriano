@@ -70,3 +70,14 @@ pip install -r requirements.txt
 # 3. Ejecutar los notebooks en orden (01 -> 06)
 jupyter notebook notebooks/
 ```
+
+---
+
+## Resumen de Resultados Principales
+
+| Paradigma | Modelo | Resultado Clave (Test / Muestra) |
+| :--- | :--- | :--- |
+| **Supervisado** | Regresión Logística (`C=10.0`, 5-fold CV) | Accuracy: `99.99%` · F1: `0.9998` · ROC-AUC: `1.0000` (sin `x_spam_score` ni `num_urls`) |
+| **No Supervisado** | DBSCAN (`eps=1.42`, `min_samples=15`, PCA 6) | `12` clústeres · `1.94%` ruido · Silhouette: `0.2747` (campañas puras de spam y validación *atípico ≠ spam*) |
+| **Refuerzo** | SARSA *on-policy* (`96` estados, `3` acciones) | `+420.67` pts / 100 correos · `90.20%` ham entregado · solo `1.07%` ham bloqueado · `91.38%` spam interceptado |
+
